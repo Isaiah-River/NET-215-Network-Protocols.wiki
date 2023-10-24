@@ -39,5 +39,9 @@ With both sides of my router configured, I could move onto configuring the IPv6 
 
 ### Part 3 - PC Configuration
 
+I began configuring the IPv6 addresses for the PCs by going into the IP configuration window, and setting them to automatic rather than static. I had an issue where I was not receiving automatic IPv6 addresses. After some Googling I found that using the command `ipv6 unicast-routing` in my routers config terminal would fix this issue.
 
-### Part 1 - 
+![image](https://github.com/Isaiah-River/NET-215/assets/122812369/a8c693a6-bb32-40fb-888f-5e393b87b918)
+
+
+
