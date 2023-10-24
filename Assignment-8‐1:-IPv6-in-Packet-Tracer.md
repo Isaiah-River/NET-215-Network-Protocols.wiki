@@ -29,16 +29,15 @@ In order to configure the router I first had to designate two different subnets 
 
 `no shut`
 
+![image](https://github.com/Isaiah-River/NET-215/assets/122812369/ee2bacf2-8e81-46c3-9986-db0c9992f18d)
+
 I then repeated this with the `G0/1` interface.
 
 ![image](https://github.com/Isaiah-River/NET-215/assets/122812369/caaee6ea-c326-4ace-8cb3-8db117cb59b8)
 
+With both sides of my router configured, I could move onto configuring the IPv6 for the PCs on the network
+
+### Part 3 - PC Configuration
 
 
-
-
-
-![image](https://github.com/Isaiah-River/NET-215/assets/122812369/ee2bacf2-8e81-46c3-9986-db0c9992f18d)
-
-### Part 1 - 
 ### Part 1 - 
