@@ -29,6 +29,10 @@ In order to configure the router I first had to designate two different subnets 
 
 `no shut`
 
+I then repeated this with the `G0/1` interface.
+
+![image](https://github.com/Isaiah-River/NET-215/assets/122812369/caaee6ea-c326-4ace-8cb3-8db117cb59b8)
+
 
 
 
