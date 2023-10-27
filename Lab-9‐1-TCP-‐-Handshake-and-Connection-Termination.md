@@ -32,7 +32,12 @@ To analyze the TCP connection termination process I had to repeat similar steps 
 
 ![image](https://github.com/Isaiah-River/NET-215/assets/122812369/ac9c1ec8-ddaa-4fed-8beb-1bb72b95ec09)
 
+I then reenabled relative sequence numbers.
 
+![image](https://github.com/Isaiah-River/NET-215/assets/122812369/37c63c4c-ef16-44ae-b6f4-976b9a0352ba)
 
+I then analyzed the bytes sent between the server and the browser.
+
+![image](https://github.com/Isaiah-River/NET-215/assets/122812369/06de8406-1c92-40a5-9b31-058ba308e9d6)
 
  
