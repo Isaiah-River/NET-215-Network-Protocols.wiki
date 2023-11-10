@@ -1,3 +1,10 @@
+# Main Lab
+### Overview
+For this lab I worked in packet tracer to create VLANs.
+**Objectives:**
+* Familiarize myself creating VLANs in packet tracer
+### Part 1 - Separate VLANs
+
 In this scenario, the VLANS are for physically distinct units that are separated and housed in various office areas within an organization, with three of the nodes already configured for me. I began by defining the Admin vlan on the switch by going to the Central Switch and then the Config tab. I then clicked on the VLAN database, and created vlan 30 and labeled it Admin.
 
 ![image](https://github.com/Isaiah-River/NET-215-Network-Protocols/assets/122812369/8909b6dc-e2d0-4e6c-b219-de5a8e017f5f)
