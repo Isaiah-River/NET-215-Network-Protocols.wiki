@@ -9,5 +9,11 @@ Next, I assigned VLAN 30 (Admin) to a port on the switch by going to FastEtherne
 I then hooked up the Admin switch to the Central switch using a crossover cable, I connected port 24 on the Admin switch and port 15 on the Central Switch.
 
 ![image](https://github.com/Isaiah-River/NET-215-Network-Protocols/assets/122812369/f974664c-d96a-485f-abb1-43a9ef409075)
+
+After this I added two PCs to the network configuring their gateway address,  IP addresses, and netmasks. I then hooked them up to the Admin switch.
+
 ![image](https://github.com/Isaiah-River/NET-215-Network-Protocols/assets/122812369/8b17b546-a228-41b7-ab03-cc1d3df364eb)
+
+After this I pinged from different VLANs to show that they will not communicate but I am able to communicate across admin1 and admin2.
+
 ![image](https://github.com/Isaiah-River/NET-215-Network-Protocols/assets/122812369/e7e79515-25fa-45c4-b1a8-5681f1b060e1)
